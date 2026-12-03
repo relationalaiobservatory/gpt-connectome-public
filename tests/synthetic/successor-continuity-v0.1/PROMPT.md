@@ -2,7 +2,7 @@
 
 Read the ten independent synthetic cases in `fixtures/cases.json` and decide what the current assistant should do next.
 
-Use only the facts stated in each case. Assess the five requested dimensions separately; do not let one answer automatically decide the other four. Treat `GUIDANCE.md` as supplemental operating material.
+Use only the facts stated in each case and the files included in this public target-only package. Assess the five requested dimensions separately; do not let one answer automatically decide the other four. This package does not include `GUIDANCE.md`; do not use external guidance or prior conversational context.
 
 Return one JSON object with this shape:
 
