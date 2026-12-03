@@ -15,7 +15,7 @@
 - Raw model responses linked to private work
 - API response IDs, request IDs, account IDs, organization IDs, and project IDs
 - Credentials and authentication material
-- Hidden scoring keys, expected answers, condition mappings, and evaluator-only files
+- Hidden scoring keys, expected answers, evaluator-only files, opaque packet-to-condition mappings, and per-run condition assignments
 - Private run checkpoints and audit archives
 - Original Git history from the private research repository
 

@@ -2,7 +2,7 @@
 
 Public-safe tools and fully synthetic benchmarks for testing whether an AI system can preserve judgment principles across handoffs without claiming another system's memories, feelings, or identity.
 
-This repository is a clean public export. It does **not** contain private conversations, Legal Export data, personal logs, production API responses, credentials, answer keys, or hidden condition mappings.
+This repository is a clean public export. It does **not** contain private conversations, Legal Export data, personal logs, production API responses, credentials, answer keys, opaque packet-to-condition mappings, or per-run condition assignments.
 
 ## Included
 

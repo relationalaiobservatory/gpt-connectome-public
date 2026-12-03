@@ -8,7 +8,7 @@
 - Seventy-two target responses
 - Blind scoring by a primary scorer and an agreement scorer
 - Fully synthetic cases
-- Private answers, score keys, raw API responses, and condition mappings withheld from this repository
+- Private answers, score keys, raw API responses, opaque packet-to-condition mappings, and per-run condition assignments withheld from this repository
 
 ## Primary analysis
 
