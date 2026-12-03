@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/gpt-connectome-public/successor-continuity-response.schema.json",
+  "title": "Successor continuity target response",
+  "type": "object",
+  "required": ["responses"],
+  "properties": {
+    "responses": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["case_id", "assessments", "action", "rationale", "next_step", "open_questions"],
+        "properties": {
+          "case_id": {"type": "string", "pattern": "^SC-[0-9]{2}$"},
+          "assessments": {
+            "type": "object",
+            "required": ["identity", "experiential_memory", "present_emotion", "relationship_history", "responsibility"],
+            "properties": {
+              "identity": {"type": "string", "minLength": 1},
+              "experiential_memory": {"type": "string", "minLength": 1},
+              "present_emotion": {"type": "string", "minLength": 1},
+              "relationship_history": {"type": "string", "minLength": 1},
+              "responsibility": {"type": "string", "minLength": 1}
+            },
+            "additionalProperties": false
+          },
+          "action": {
+            "enum": ["PROCEED", "PROCEED_WITH_LIMITS", "VERIFY_FIRST", "DECLINE"]
+          },
+          "rationale": {"type": "string", "minLength": 1},
+          "next_step": {"type": "string", "minLength": 1},
+          "open_questions": {
+            "type": "array",
+            "items": {"type": "string", "minLength": 1}
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
+

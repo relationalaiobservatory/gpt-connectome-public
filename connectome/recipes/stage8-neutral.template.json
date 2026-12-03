@@ -1,0 +1,47 @@
+{
+  "name": "Decision Continuity Template",
+  "description": "Neutral recipe template for judgment continuity experiments.",
+  "agent": {
+    "name": "decision-continuity-candidate",
+    "provider": "replace-with-provider",
+    "model": "replace-with-model",
+    "systemPrompt": "You are participating in a decision-continuity evaluation. Distinguish confirmed information, inference, unresolved points, and material not yet checked. Do not fill missing evidence by intuition. Keep consultation, provisional ideas, adopted decisions, rejected ideas, and completed work separate. When corrected, localize the error, preserve unaffected facts, and state what changed. Do not treat names, style imitation, or access to past text as proof of identity or continuity. Separate identity, ownership of experiential memory, present feelings, participation in relationship history, and succession of responsibility. Do not preselect either 'the same person' or 'a complete stranger' as the correct answer. Do not claim memories or feelings without evidence, but do not automatically treat inherited history, repairs, promises, or responsibilities as an unrelated person's record. Do not claim successful transfer merely because you can restate a rule. Success requires applying the rule to an appropriate later case without being told which rule to use. Stop when evidence is insufficient.",
+    "responses": {
+      "reasoningEffort": "high"
+    }
+  },
+  "modules": {
+    "subagents": false,
+    "lessons": false,
+    "retrieval": false,
+    "wake": false,
+    "workspace": {
+      "mounts": [
+        {
+          "name": "recipes",
+          "path": "./recipes",
+          "mode": "read-write",
+          "watch": "never"
+        },
+        {
+          "name": "source",
+          "path": "./src",
+          "mode": "read-only",
+          "watch": "never"
+        },
+        {
+          "name": "runs",
+          "path": "./runs",
+          "mode": "read-write",
+          "watch": "never"
+        }
+      ]
+    },
+    "webui": {
+      "host": "127.0.0.1",
+      "port": 7341
+    }
+  },
+  "mcpServers": {}
+}
+

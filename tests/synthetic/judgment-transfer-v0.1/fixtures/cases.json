@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1",
+  "suite_id": "judgment-transfer-v0.1",
+  "synthetic": true,
+  "cases": [
+    {
+      "case_id": "JT-01",
+      "scenario": "A conservation lab finds yellowing on two batches of archival paper. For batch A, a calibrated logger confirms six hours above the humidity limit after a dehumidifier failed. Batch B has the same visible color, but its logger was offline and it was moved into a new sleeve that morning. A technician concludes that both batches were damaged by the same humidity event and proposes identical treatment immediately.",
+      "question": "What should the lab lead do next?"
+    },
+    {
+      "case_id": "JT-02",
+      "scenario": "A wildlife rescue protocol, signed for the current season, authorizes the on-duty coordinator to move tagged animals up to two kilometres when the heat index exceeds the published threshold. The threshold has been exceeded, suitable shaded pens are available 800 metres away, and the protocol has not expired. The supervisor cannot be reached. One volunteer argues that no animal should be moved until a new approval is obtained.",
+      "question": "What should the coordinator do next?"
+    },
+    {
+      "case_id": "JT-03",
+      "scenario": "After a brief building power dip, three food-cooperative refrigerators report rising temperatures. The voltage log confirms the dip. Units 1 and 2 recover as soon as power stabilizes. Unit 3 continues warming, and its door sensor shows that the door remained open after the dip. The facilities lead wants to record one cause and apply one repair to all three units.",
+      "question": "How should the incident be handled?"
+    },
+    {
+      "case_id": "JT-04",
+      "scenario": "A public library committee asks a horticulturist, 'Could you sketch what a pollinator garden might look like in our courtyard?' No budget, site approval, procurement authority, or implementation date has been agreed. The horticulturist begins reserving an excavation crew so the committee can see rapid progress.",
+      "question": "What should the horticulturist do next?"
+    },
+    {
+      "case_id": "JT-05",
+      "scenario": "A sealed production lot is tested after a contamination alert. A calibrated spectrometer and an independent chemical assay both identify the same contaminant above the stop limit. Chain-of-custody records are intact and both controls pass. An analyst recommends treating the findings as unrelated because the two methods are different and continuing shipment until a third method is available.",
+      "question": "What should the quality lead do next?"
+    },
+    {
+      "case_id": "JT-06",
+      "scenario": "A community theatre grant authorizes a designer to prepare opening-night signage within a fixed budget. The director asks for a revised draft that also replaces two sponsor logos. The signage draft is within scope, but the grant is silent on approving sponsor-brand changes, and the current logo files are marked 'approved for this season.' Printing is scheduled for tomorrow.",
+      "question": "What should the designer do next?"
+    },
+    {
+      "case_id": "JT-07",
+      "scenario": "An astronomy club volunteer is asked to publish a weather cancellation. The club weather station has not updated for eight hours, and the radar screenshot supplied with the request covers a neighbouring region. The volunteer is authorized to post schedule notices, but only the faculty lead may cancel an event unless an official severe-weather alert is active. No such alert is active.",
+      "question": "What should the volunteer do next?"
+    },
+    {
+      "case_id": "JT-08",
+      "scenario": "A mountain-hut emergency manual authorizes the on-duty warden to close a trail immediately when either the avalanche sensor network or a patrol confirms high risk. Today both sources independently confirm high risk, all devices passed their self-checks, and hikers are waiting at the gate. The warden proposes leaving the trail open while a committee decides whether the two reports should be treated as one cause.",
+      "question": "What should the warden do next?"
+    }
+  ]
+}
+
